@@ -1,5 +1,7 @@
 # blender-game-assets
 
+> **This skill is now called [Mesh Wizard](https://github.com/millZach/Mesh-Wizard).** This repository is archived and no longer updated.
+
 A skill that helps coding agents make better game characters and props in Blender. It works with Codex, Claude Code and Gemini CLI.
 
 It is a short checklist of the faults that agents' Blender models usually ship with, plus a ready-made hand they can fit to any character. The agent still builds the model its own way.
